@@ -25,6 +25,7 @@ translate_desc() {
         "moderate rain at times"|"moderate rain") echo "Умеренный дождь" ;;
         "heavy rain at times"|"heavy rain") echo "Сильный дождь" ;;
         "patchy snow nearby"|"patchy snow possible"|"patchy snow in nearby") echo "Местами небольшой снег" ;;
+        "moderate snow") echo "Умеренный снег" ;;
         "patchy sleet nearby"|"patchy sleet possible"|"patchy sleet in nearby") echo "Местами небольшой мокрый снег" ;;
         "patchy freezing drizzle nearby"|"patchy freezing drizzle possible"|"patchy freezing drizzle in nearby") echo "Местами изморозь" ;;
         "thundery outbreaks nearby"|"thundery outbreaks possible"|"thundery outbreaks in nearby") echo "Местами грозы" ;;
